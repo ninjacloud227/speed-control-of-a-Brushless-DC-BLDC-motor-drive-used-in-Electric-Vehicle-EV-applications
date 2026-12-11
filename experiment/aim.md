@@ -1,7 +1,7 @@
 
-### Main Aim
+### Main Aim 
 
-To study and simulate the speed control of a Brushless DC (BLDC) motor drive used in Electric Vehicle (EV) applications.
+Test it """ To study and simulate the speed control of a Brushless DC (BLDC) motor drive used in Electric Vehicle (EV) applications.
 
 ### Objectives
 
