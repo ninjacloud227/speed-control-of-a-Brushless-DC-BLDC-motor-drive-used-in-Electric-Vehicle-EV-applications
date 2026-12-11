@@ -1,36 +1,173 @@
+
 {
   "version": 2.0,
   "questions": [
     {
-      "question": "This is a Sample Question 1?",
+      "question": "What is the full form of BLDC?",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "Brushless DC",
+        "b": "Brushless Direct Current",
+        "c": "Basic Linear DC Circuit",
+        "d": "Battery Less Drive Control"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "This is an incomplete expansion.",
+        "b": "Correct! BLDC stands for Brushless Direct Current.",
+        "c": "This is not the correct expansion.",
+        "d": "This is not the correct expansion."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Which component is used in a BLDC motor rotor?",
+      "answers": {
+        "a": "Permanent magnets",
+        "b": "Carbon brushes",
+        "c": "Commutator",
+        "d": "Slip rings"
+      },
+      "explanations": {
+        "a": "Correct! BLDC motors generally use permanent magnets in their rotor.",
+        "b": "BLDC motors do not use mechanical carbon brushes.",
+        "c": "BLDC motors use electronic commutation instead of a mechanical commutator.",
+        "d": "Slip rings are not normally used in BLDC motor construction."
       },
       "correctAnswer": "a",
       "difficulty": "beginner"
     },
     {
-      "question": "This is a Sample Question 2?",
+      "question": "Which type of commutation is used in a BLDC motor?",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "Mechanical commutation",
+        "b": "Electronic commutation",
+        "c": "Manual commutation",
+        "d": "Hydraulic commutation"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "Mechanical commutation is associated with conventional brushed motors.",
+        "b": "Correct! BLDC motors use electronic switching for commutation.",
+        "c": "Manual commutation is not used.",
+        "d": "Hydraulic commutation is not applicable."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Which component controls the speed of a BLDC motor?",
+      "answers": {
+        "a": "Transformer",
+        "b": "Electronic controller",
+        "c": "Mechanical switch",
+        "d": "Fuse"
+      },
+      "explanations": {
+        "a": "A transformer does not directly perform BLDC speed control.",
+        "b": "Correct! The electronic controller manages motor operation and speed.",
+        "c": "A mechanical switch cannot provide continuous electronic speed control.",
+        "d": "A fuse is a protective device."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "What does PWM stand for?",
+      "answers": {
+        "a": "Power Wave Modulation",
+        "b": "Pulse Width Modulation",
+        "c": "Phase Wave Motor",
+        "d": "Power Winding Method"
+      },
+      "explanations": {
+        "a": "This is not the correct expansion.",
+        "b": "Correct! PWM stands for Pulse Width Modulation.",
+        "c": "This is not the correct expansion.",
+        "d": "This is not the correct expansion."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Which part supplies electrical energy in an electric vehicle?",
+      "answers": {
+        "a": "Battery",
+        "b": "Gearbox",
+        "c": "Wheel",
+        "d": "Brake"
+      },
+      "explanations": {
+        "a": "Correct! The battery supplies electrical energy to the drive system.",
+        "b": "The gearbox transfers mechanical power.",
+        "c": "Wheels convert mechanical motion into vehicle movement.",
+        "d": "The brake is used to slow down the vehicle."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Which part of a BLDC motor contains the windings?",
+      "answers": {
+        "a": "Rotor",
+        "b": "Stator",
+        "c": "Shaft",
+        "d": "Bearing"
+      },
+      "explanations": {
+        "a": "The rotor generally contains permanent magnets.",
+        "b": "Correct! The stator contains the motor windings.",
+        "c": "The shaft transfers mechanical rotation.",
+        "d": "Bearings support rotating components."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "What is the unit of motor speed?",
+      "answers": {
+        "a": "Volt",
+        "b": "Ampere",
+        "c": "RPM",
+        "d": "Watt"
+      },
+      "explanations": {
+        "a": "Volt measures electrical potential difference.",
+        "b": "Ampere measures electric current.",
+        "c": "Correct! RPM means revolutions per minute.",
+        "d": "Watt measures power."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Which device converts DC power into controlled AC power for a three-phase BLDC motor?",
+      "answers": {
+        "a": "Rectifier",
+        "b": "Inverter",
+        "c": "Transformer",
+        "d": "Capacitor"
+      },
+      "explanations": {
+        "a": "A rectifier converts AC into DC.",
+        "b": "Correct! An inverter supplies controlled phase voltages and currents from a DC source.",
+        "c": "A transformer changes AC voltage levels.",
+        "d": "A capacitor stores electrical energy."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "What is one major advantage of BLDC motors in electric vehicles?",
+      "answers": {
+        "a": "High maintenance",
+        "b": "Low efficiency",
+        "c": "High efficiency and low maintenance",
+        "d": "Mechanical brush requirement"
+      },
+      "explanations": {
+        "a": "BLDC motors generally require less maintenance.",
+        "b": "BLDC motors are known for high efficiency.",
+        "c": "Correct! High efficiency and low maintenance make them suitable for EVs.",
+        "d": "BLDC motors do not require mechanical brushes."
       },
       "correctAnswer": "c",
       "difficulty": "beginner"

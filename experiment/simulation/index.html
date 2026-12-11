@@ -1,13 +1,103 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<!-- Add CSS at the head of HTML file -->
-    <link rel="stylesheet" href="./css/main.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLDC Motor Speed Control - EV</title>
+    <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-		<!-- Your code goes here-->
 
-	<!-- Add JS at the bottom of HTML file --> 
-        <script src="./js/main.js"></script>
+<header>
+    <h1>BLDC MOTOR SPEED CONTROL</h1>
+    <p>Electric Vehicle Drive Simulation</p>
+</header>
+
+<main class="container">
+
+    <section class="motor-section">
+        <h2>2D Motor Simulation</h2>
+
+        <div class="motor">
+            <div class="motor-body">
+                <div class="rotor" id="rotor">
+                    <div class="rotor-core"></div>
+                    <div class="magnet north">N</div>
+                    <div class="magnet south">S</div>
+                </div>
+            </div>
+            <p>BLDC Motor</p>
+        </div>
+
+        <div class="status" id="status">
+            Motor Stopped
+        </div>
+    </section>
+
+    <section class="control-section">
+        <h2>Speed Controller</h2>
+
+        <label for="speedSlider">Reference Speed (RPM)</label>
+        <div class="target-value" id="targetValue">1500 RPM</div>
+
+        <input type="range"
+               id="speedSlider"
+               min="0"
+               max="5000"
+               value="1500"
+               step="100">
+
+        <div class="buttons">
+            <button type="button" id="startBtn">START MOTOR</button>
+            <button type="button" id="stopBtn">STOP MOTOR</button>
+        </div>
+    </section>
+
+    <section class="display-section">
+        <h2>Live Parameters</h2>
+
+        <div class="parameter">
+            <span>Reference Speed</span>
+            <strong id="reference">1500 RPM</strong>
+        </div>
+
+        <div class="parameter">
+            <span>Actual Speed</span>
+            <strong id="actual">0 RPM</strong>
+        </div>
+
+        <div class="parameter">
+            <span>PWM Duty Cycle</span>
+            <strong id="pwm">0%</strong>
+        </div>
+
+        <div class="parameter">
+            <span>Speed Error</span>
+            <strong id="error">1500 RPM</strong>
+        </div>
+    </section>
+
+    <section class="block-section">
+        <h2>EV Drive System</h2>
+
+        <div class="flow">
+            <div class="block">Battery</div>
+            <div class="arrow">→</div>
+            <div class="block">Controller</div>
+            <div class="arrow">→</div>
+            <div class="block">Inverter</div>
+            <div class="arrow">→</div>
+            <div class="block">BLDC Motor</div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Virtual Lab | Speed Control of BLDC Motor Drive for EV Applications</p>
+</footer>
+
+<script src="js/main.js"></script>
 </body>
 </html>

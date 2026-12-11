@@ -1,39 +1,176 @@
+
 {
   "version": 2.0,
   "questions": [
     {
-      "question": "This is a Sample Question 1?",
+      "question": "What is the main function of an electronic commutator in a BLDC motor?",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "To store electrical energy",
+        "b": "To switch stator phase currents in the correct sequence",
+        "c": "To reduce battery size",
+        "d": "To provide mechanical braking"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "Energy storage is not the primary function of electronic commutation.",
+        "b": "Correct! Electronic commutation switches phase currents according to rotor position.",
+        "c": "It does not directly reduce battery size.",
+        "d": "It does not directly provide mechanical braking."
       },
-      "correctAnswer": "a",
-      "difficulty": "beginner"
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
     },
     {
-      "question": "This is a Sample Question 2?",
+      "question": "How does PWM control the effective voltage supplied to a motor?",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "By changing the supply frequency only",
+        "b": "By changing the ON and OFF duration of switching signals",
+        "c": "By changing the motor winding material",
+        "d": "By increasing the number of poles"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "PWM primarily controls the switching duty cycle.",
+        "b": "Correct! PWM changes the switching ON and OFF duration to control average voltage.",
+        "c": "Winding material does not determine PWM operation.",
+        "d": "Changing the number of poles is not a PWM technique."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What is the formula for PWM duty cycle?",
+      "answers": {
+        "a": "(Total Time / ON Time) x 100",
+        "b": "(ON Time / Total Time) x 100",
+        "c": "(OFF Time / Voltage) x 100",
+        "d": "(Voltage / Current) x 100"
+      },
+      "explanations": {
+        "a": "This is the inverse of the duty-cycle relationship.",
+        "b": "Correct! Duty cycle is the ratio of ON time to total switching period multiplied by 100.",
+        "c": "This is not the duty-cycle formula.",
+        "d": "This is not the duty-cycle formula."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What happens when the reference speed is increased in the simulation?",
+      "answers": {
+        "a": "The target speed decreases",
+        "b": "The motor immediately stops",
+        "c": "The simulated motor speed gradually increases",
+        "d": "The battery is disconnected"
+      },
+      "explanations": {
+        "a": "Increasing the reference speed raises the target.",
+        "b": "The motor does not stop because of an increased target speed.",
+        "c": "Correct! The simulated actual speed gradually approaches the increased reference speed.",
+        "d": "Changing the speed reference does not disconnect the battery."
       },
       "correctAnswer": "c",
-      "difficulty": "beginner"
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What is speed error in a motor speed-control system?",
+      "answers": {
+        "a": "Actual Speed - Reference Speed",
+        "b": "Reference Speed - Actual Speed",
+        "c": "Reference Speed + Actual Speed",
+        "d": "Reference Speed x Actual Speed"
+      },
+      "explanations": {
+        "a": "This gives the opposite sign of the defined error.",
+        "b": "Correct! Speed error is calculated as reference speed minus actual speed.",
+        "c": "Adding speeds does not calculate error.",
+        "d": "Multiplying speeds does not calculate error."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What is the main function of Hall sensors in a BLDC motor?",
+      "answers": {
+        "a": "Measure battery temperature",
+        "b": "Detect rotor position",
+        "c": "Increase battery voltage",
+        "d": "Control vehicle headlights"
+      },
+      "explanations": {
+        "a": "Temperature measurement requires a suitable temperature sensor.",
+        "b": "Correct! Hall sensors detect rotor position for electronic commutation.",
+        "c": "Hall sensors do not increase battery voltage.",
+        "d": "They are not used to control headlights."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Which component converts battery DC power into three-phase motor supply?",
+      "answers": {
+        "a": "Inverter",
+        "b": "Mechanical gearbox",
+        "c": "Bearing",
+        "d": "Fuse"
+      },
+      "explanations": {
+        "a": "Correct! The inverter generates controlled three-phase electrical output from DC power.",
+        "b": "A gearbox transfers mechanical power.",
+        "c": "A bearing supports the rotating shaft.",
+        "d": "A fuse provides electrical protection."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simplified simulation model, what does the response factor K represent?",
+      "answers": {
+        "a": "Battery capacity",
+        "b": "The rate at which simulated speed approaches the target speed",
+        "c": "Number of motor poles",
+        "d": "Maximum battery current"
+      },
+      "explanations": {
+        "a": "K does not represent battery capacity.",
+        "b": "Correct! K determines the response rate of the simplified speed model.",
+        "c": "K does not represent the number of poles.",
+        "d": "K does not represent maximum battery current."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the target speed is 2500 RPM and maximum speed is 5000 RPM, what is the illustrative duty cycle in this simulation?",
+      "answers": {
+        "a": "25%",
+        "b": "50%",
+        "c": "75%",
+        "d": "100%"
+      },
+      "explanations": {
+        "a": "25% would correspond to a target of 1250 RPM.",
+        "b": "Correct! (2500 / 5000) x 100 = 50%.",
+        "c": "75% would correspond to a target of 3750 RPM.",
+        "d": "100% would correspond to a target of 5000 RPM."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Why are BLDC motors preferred in many electric vehicle applications?",
+      "answers": {
+        "a": "They require frequent brush replacement",
+        "b": "They have low efficiency",
+        "c": "They offer high efficiency, compact design and low maintenance",
+        "d": "They cannot operate at variable speeds"
+      },
+      "explanations": {
+        "a": "BLDC motors do not use mechanical brushes.",
+        "b": "BLDC motors are generally highly efficient.",
+        "c": "Correct! These characteristics make BLDC motors suitable for EV applications.",
+        "d": "BLDC motors support electronic variable-speed control."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
     }
   ]
 }

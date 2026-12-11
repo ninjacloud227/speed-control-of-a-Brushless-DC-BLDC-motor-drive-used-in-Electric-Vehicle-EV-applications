@@ -1,1 +1,207 @@
-/* You CSS goes in here */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    background: #172b46;
+    border-bottom: 3px solid #00c6ff;
+}
+
+header h1 {
+    color: #00c6ff;
+    font-size: 26px;
+}
+
+header p {
+    margin-top: 8px;
+    color: #cbd5e1;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+section {
+    background: #1d293b;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+h2 {
+    color: #00c6ff;
+    margin-bottom: 25px;
+}
+
+.motor {
+    padding: 15px;
+}
+
+.motor-body {
+    width: 190px;
+    height: 190px;
+    border: 12px solid #64748b;
+    border-radius: 50%;
+    background: #334155;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 20px #00c6ff55;
+}
+
+.rotor {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: #0f172a;
+    border: 5px solid #00c6ff;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rotor-core {
+    width: 35px;
+    height: 35px;
+    background: #cbd5e1;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.magnet {
+    position: absolute;
+    width: 35px;
+    height: 55px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.north {
+    background: #ef4444;
+    top: 8px;
+}
+
+.south {
+    background: #3b82f6;
+    bottom: 8px;
+}
+
+.motor p {
+    margin-top: 15px;
+}
+
+.status {
+    color: #facc15;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.target-value {
+    font-size: 1.17em;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+input[type="range"] {
+    width: 90%;
+    margin: 25px 0;
+    accent-color: #00c6ff;
+    cursor: pointer;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#startBtn {
+    background: #16a34a;
+}
+
+#stopBtn {
+    background: #dc2626;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.parameter {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 5px;
+    border-bottom: 1px solid #475569;
+}
+
+.parameter strong {
+    color: #00c6ff;
+}
+
+.flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.block {
+    background: #075985;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.arrow {
+    color: #00c6ff;
+    font-size: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+}
+
+@media(max-width: 700px) {
+    .container {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+}
