@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Introduction
 
 
@@ -22,3 +23,6 @@ SrNo | Name | Faculty or Student | Department| Institute | Email id
 :--|:--|:--|:--|:--|:--|
 1 | . | . | . | . | .
 2 | . | . | . | . | .
+=======
+# speed-control-of-a-Brushless-DC-BLDC-motor-drive-used-in-Electric-Vehicle-EV-applications
+>>>>>>> 622b074b612e9357e66c5232792473394eb7ba38
