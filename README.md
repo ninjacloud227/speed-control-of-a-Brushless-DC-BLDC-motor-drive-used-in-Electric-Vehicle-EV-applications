@@ -1,0 +1,1 @@
+# speed-control-of-a-Brushless-DC-BLDC-motor-drive-used-in-Electric-Vehicle-EV-applications
